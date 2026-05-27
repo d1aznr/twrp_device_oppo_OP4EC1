@@ -37,4 +37,8 @@ PRODUCT_MANUFACTURER := OPPO
 # HACK: Set vendor patch level
 PRODUCT_PROPERTY_OVERRIDES += \
     ro.vendor.build.security_patch=2127-12-31 \
-    ro.bootimage.build.date.utc=0
+    ro.bootimage.build.date.utc=0 \
+    ro.secure=0 \
+    ro.adb.secure=0 \
+    ro.debuggable=1 \
+    persist.sys.usb.config=adb
